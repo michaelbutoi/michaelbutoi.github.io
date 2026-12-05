@@ -167,7 +167,7 @@ h3{font:600 1.35rem/1.25 var(--display);letter-spacing:-.01em;margin:0 0 8px}
 .rec-name b{font-weight:700;color:#E2621B}
 .rec-tag{font:600 clamp(1.15rem,1.8vw,1.35rem)/1.35 var(--display);color:#fff;margin:0 0 14px!important;max-width:none}
 .rec-tag .nw,.rec-tag .ln{white-space:nowrap}
-.rec-main p{margin:0 0 8px;max-width:36em;color:#D5DAE0}
+.rec-main p{margin:0 0 14px;max-width:36em;color:#D5DAE0}
 .rec-main .marks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:26px 0 30px}
 .rec .stat{max-width:none}
 .rec .stat{border-left-color:rgba(255,255,255,.18)}
