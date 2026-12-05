@@ -235,3 +235,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .bar nav{font-size:14px}
   .bar nav a.nav-rec{font-size:13.5px;padding:6px 9px}
 }
+
+/* framed portrait */
+.me-fig{margin:0;padding:6px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(21,21,21,.05),0 12px 30px rgba(21,21,21,.10)}
+.me-fig .me-photo{border-radius:7px}
+@media (max-width:560px){
+  .me-fig{width:172px}
+  .me-fig .me-photo{width:100%}
+}
