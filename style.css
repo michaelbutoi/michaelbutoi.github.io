@@ -195,9 +195,9 @@ h3{font:600 1.35rem/1.25 var(--display);letter-spacing:-.01em;margin:0 0 8px}
   .rec-main .marks{grid-template-columns:1fr;gap:14px}
 }
 
-/* nav link to the recommended supplier, in the supplier's colours */
+/* nav link to the recommended supplier, in the supplier's orange */
 .bar nav{align-items:center}
-.bar nav a.nav-rec{background:#0E2338;color:#fff;font-weight:600;padding:6px 15px;border-radius:999px;box-shadow:inset 0 -2px 0 #E2621B;transition:background-color .15s,color .15s,box-shadow .15s}
-.bar nav a.nav-rec:hover{background:#E2621B;color:#0E2338;text-decoration:none;box-shadow:none}
+.bar nav a.nav-rec{color:#B8470B;font-weight:600;background:rgba(226,98,27,.11);padding:5px 12px;border-radius:6px;transition:background-color .15s,color .15s}
+.bar nav a.nav-rec:hover{background:#D4560F;color:#fff;text-decoration:none}
 .bar nav a.nav-rec:focus-visible{outline-color:#E2621B}
 @media (prefers-reduced-motion:reduce){.bar nav a.nav-rec{transition:none}}
