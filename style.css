@@ -201,3 +201,13 @@ h3{font:600 1.35rem/1.25 var(--display);letter-spacing:-.01em;margin:0 0 8px}
 .bar nav a.nav-rec:hover{background:#D4560F;color:#fff;text-decoration:none}
 .bar nav a.nav-rec:focus-visible{outline-color:#E2621B}
 @media (prefers-reduced-motion:reduce){.bar nav a.nav-rec{transition:none}}
+
+/* portrait beside the intro */
+.me{display:grid;grid-template-columns:clamp(140px,14vw,184px) minmax(0,1fr);gap:clamp(18px,2.4vw,30px);align-items:start;margin:0 0 32px}
+.me .intro{margin:0}
+.me-photo{width:100%;height:auto;display:block;border-radius:6px}
+.about{display:block}
+@media (max-width:560px){
+  .me{grid-template-columns:1fr}
+  .me-photo{width:160px}
+}
