@@ -243,3 +243,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .me-fig{width:172px}
   .me-fig .me-photo{width:100%}
 }
+
+/* Recommended tag: last in the bar and quieter, an outline instead of a filled tag (6 Dec) */
+.bar nav a.nav-rec{font-weight:500;background:transparent;border:1px solid rgba(226,98,27,.38);padding:3px 10px;font-size:.92em}
+.bar nav a.nav-rec:hover{background:rgba(226,98,27,.10);color:#9A3A08;text-decoration:none}
+@media (max-width:1024px),(pointer:coarse){.bar nav a.nav-rec{padding:5px 10px}}
+@media (max-width:560px){.bar nav a.nav-rec{padding:5px 10px;font-size:14px}}
+@media (max-width:359px){.bar nav a.nav-rec{font-size:13px;padding:4px 8px}}
