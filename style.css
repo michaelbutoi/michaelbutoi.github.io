@@ -257,4 +257,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .reach svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .reach a.wa svg{color:#128C3E}
 @media (prefers-reduced-motion:reduce){.reach a{transition:none}}
-@media (max-width:359px){.reach{font-size:13.5px;gap:6px}.reach a{padding:9px 9px;gap:6px}}
+@media (max-width:359px){.reach{font-size:13.5px;gap:6px}.reach a{padding:9px 9px;gap:6px}}/* full name in the header (7 Dec): on phones the name wraps beside the Recommended tag instead of running under it */
+@media (max-width:560px){.bar .name{padding-right:132px;font-size:21px;line-height:1.15}}
+@media (max-width:359px){.bar .name{padding-right:112px;font-size:18px}}
