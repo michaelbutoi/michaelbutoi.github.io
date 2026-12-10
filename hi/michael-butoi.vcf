@@ -2,10 +2,11 @@ BEGIN:VCARD
 VERSION:3.0
 N:Butoi;Michael;Gildenhuys;;
 FN:Michael Gildenhuys Butoi
+ORG:Butoi Consulting
 TITLE:Software Developer & IT Consultant
-TEL;TYPE=CELL,VOICE:+27 74 024 1597
-EMAIL;TYPE=INTERNET:michaelbutoi2004@gmail.com
-URL:https://michaelbutoi.github.io
+TEL;TYPE=CELL,VOICE:+27 62 860 7360
+EMAIL;TYPE=INTERNET:michael@butoiconsulting.co.za
+URL:https://butoiconsulting.co.za
 ADR;TYPE=WORK:;;;Humansdorp;Eastern Cape;6300;South Africa
-NOTE:Custom software, automation, data & AI. For calls please phone +27 74 024 1597 directly (not a WhatsApp call). WhatsApp for messages: https://wa.me/27740241597
+NOTE:Custom software, automation, data & AI. For calls please phone +27 62 860 7360 directly (not a WhatsApp call). WhatsApp for messages: https://wa.me/27628607360
 END:VCARD
